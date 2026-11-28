@@ -18,7 +18,7 @@ I am a Master's student in Data Science. I like working with data, building mach
 ## Featured Projects
 
 * **[Airlines Dashboard](https://github.com/josesf24/Airlines_dashboard):** A Streamlit dashboard that explores US airline operations, flight volume, and delay patterns.
-* **[Personal Website](https://github.com/josesf24/mi-pagina-web):** My personal portfolio website (work in progress).
+* **[Personal Website](https://github.com/josesf24/jls-website):** My personal portfolio website (work in progress).
 
 ## Connect With Me
 
